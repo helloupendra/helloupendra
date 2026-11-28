@@ -21,15 +21,19 @@
 
 ## What I do
 
-- **Backends and APIs.** C# / .NET and Python services for FinTech and SaaS — REST and
-  real-time — with the unglamorous parts done properly: authentication, rate limits, audit
-  trails, migrations, and tests that mean something.
-- **Full-stack web.** React and TypeScript front ends, from admin consoles and dashboards to
-  3D landing pages, on top of the APIs I write.
-- **Applied machine learning.** Deep-learning models (PyTorch, YOLO, Detectron2) put behind
-  web APIs for real-time inference, rather than left in a notebook.
-- **Data and infrastructure.** PostgreSQL and time-series pipelines that ingest and keep
-  everything, on Docker and AWS, deployed and monitored so they run without me watching.
+- **AI and computer vision** — image segmentation (YOLO, Segment Anything), image generation
+  with diffusion models, vision-language models, LLM agents and RAG, served on GPU workers in
+  production.
+- **Voice assistants** — real-time speech in and out, tools with safety checks, Hindi and
+  English, native Mac and Android apps.
+- **Backends and APIs** — C# / .NET and Python (FastAPI, Django): REST, WebSockets, queues,
+  authentication and audit trails, tested properly.
+- **Web and mobile** — React, Next.js and TypeScript dashboards and SaaS; SwiftUI and Kotlin apps
+  and widgets.
+- **Trading systems** — live market data, backtests on years of real option prices, risk
+  engines and broker simulation.
+- **Cloud and data** — PostgreSQL, MongoDB, Redis and vector stores on Docker and AWS, deployed
+  and monitored to run on their own.
 
 ## Tech I work with
 
@@ -55,6 +59,8 @@
       <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/WebSockets-010101?style=flat&logo=socketdotio&logoColor=white" />
+      <img src="https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white" />
+      <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -72,9 +78,15 @@
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
       <img src="https://img.shields.io/badge/YOLO-00B8D9?style=flat&logo=yolo&logoColor=white" />
       <img src="https://img.shields.io/badge/Detectron2-0467DF?style=flat&logo=meta&logoColor=white" />
+      <img src="https://img.shields.io/badge/Segment%20Anything-0467DF?style=flat&logo=meta&logoColor=white" />
+      <img src="https://img.shields.io/badge/Diffusers-FFD21E?style=flat&logo=huggingface&logoColor=black" />
+      <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat&logo=onnx&logoColor=white" />
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" />
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
       <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" />
+      <img src="https://img.shields.io/badge/Chroma-FF6446?style=flat" />
+      <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
       <img src="https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=flat&logo=amazonwebservices&logoColor=white" />
       <img src="https://img.shields.io/badge/MCP-000000?style=flat&logo=anthropic&logoColor=white" />
     </td>
