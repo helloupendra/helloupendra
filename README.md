@@ -150,6 +150,8 @@ archives the day overnight, and deploys new commits on its own.
 - Risk rules at leg, group and run level, evaluated by the replay engine and by the live
   guard from the same definitions, so a backtest and a live run cannot quietly disagree.
 - 27 strategy specifications: each states its rules, its parameters, and what it actually did.
+- Price widgets for the macOS menu bar and the Android and iPhone home screens, fed by one
+  read-only endpoint with a key per device — and a closed market never shows the word "closed".
 
 ### 🧾 OpenFNO Broker — a simulated Indian broker
 
@@ -167,6 +169,22 @@ market hours. This is that second world, without the money.
 - Matching, charges by trading date, positions, contract notes, auto square-off, a kill
   switch, end-of-day settlement, and a sandbox that injects latency, exchange rejections,
   lost responses and outages.
+
+### 🏁 Pitcrew — a pit wall for your coding agents
+
+[source](https://github.com/helloupendra/pitcrew) · [npm](https://www.npmjs.com/package/pitcrew-cli)
+&nbsp;·&nbsp; `TypeScript` `Node.js`
+
+Every Claude Code session on the machine, live, on one quiet page: what each agent is doing,
+what it changed, which command failed and who is waiting for a reply. Local only — no
+account, no cloud, nothing sent anywhere. `npx pitcrew-cli --demo` shows it in a minute.
+
+- A session read back in plain words: messages, each file read, each edit with its diff,
+  each command with its output.
+- Write to an agent from its session, or start a new one on a project; your own Claude Code
+  runs it, so your login, settings and permissions apply.
+- A crew of six specialist agents — QA tester, code reviewer, security auditor, test writer,
+  docs writer, dependency doctor — installed as ordinary agent files.
 
 ### 🗺️ Postgres SQL Visualizer
 
